@@ -6,7 +6,7 @@ import os
 app = Flask(__name__)
 CORS(app)
 
-client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+client = Groq(api_key=os.getenv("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"))
 
 @app.route("/generate", methods=["POST"])
 def generate():
